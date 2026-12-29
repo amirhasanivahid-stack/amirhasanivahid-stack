@@ -1,16 +1,21 @@
-## Hi there 👋
+# Vahid Amirhasani
 
-<!--
-**amirhasanivahid-stack/amirhasanivahid-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer · Python, Django & PostgreSQL · MSc in Human Genetics**
 
-Here are some ideas to get you started:
+I build web applications from database and API to interface and deployment. I’m especially interested in research software that makes scientific data easier to find, verify, and use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [SepehrSima Group](https://sepehrsimagroup.ir/) · Live client website
+I built and deployed a graphic design studio’s public portfolio and a private content-management panel so the studio could update its own work. Built with PHP and SQLite and deployed with Nginx on Linux.
+
+### GeneticsHub · Research platform in development
+I’m building a Django platform for finding and working with scientific data in Persian and English. My work focuses on scientific search, recording where data comes from, and connecting bioinformatics tools to web workflows.
+
+## Research
+
+First author of a [peer-reviewed study on long noncoding RNA expression in schizophrenia](https://pubmed.ncbi.nlm.nih.gov/39653873/) in *Biochemical Genetics*.
+
+## Work with me
+
+I’m interested in English-speaking remote full-stack roles, especially teams building data-heavy products or scientific tools. [Connect with me on LinkedIn](https://www.linkedin.com/in/vahid-amirhasani-25b533176/).
