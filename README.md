@@ -7,7 +7,7 @@ I build web applications from database and API to interface and deployment. I’
 ## Selected projects
 
 ### [SepehrSima Group](https://sepehrsimagroup.ir/) · Live client website
-I built and deployed a graphic design studio’s public portfolio and a private content-management panel so the studio could update its own work. Built with PHP and SQLite and deployed with Nginx on Linux.
+I built and deployed a graphic design studio’s public portfolio and a private content-management panel so the studio could update its own work. Built with PHP and SQLite and deployed with Nginx on Linux. The site has Persian and English versions of the portfolio, contact, and order pages.
 
 ### GeneticsHub · Research platform in development
 I’m building a Django platform for finding and working with scientific data in Persian and English. My work focuses on scientific search, recording where data comes from, and connecting bioinformatics tools to web workflows.
