@@ -10,7 +10,7 @@ I build web applications from database and API to interface and deployment. I’
 I built and deployed a graphic design studio’s public portfolio and a private content-management panel so the studio could update its own work. Built with PHP and SQLite and deployed with Nginx on Linux. The site has Persian and English versions of the portfolio, contact, and order pages.
 
 ### GeneticsHub · Research platform in development
-I’m building a Django platform for finding and working with scientific data in Persian and English. My work focuses on scientific search, recording where data comes from, and connecting bioinformatics tools to web workflows.
+I’m building a bilingual Django platform for finding and working with scientific data. The project brings together searchable gene and variant records, traceable source references, and a gateway for running bioinformatics tools as reproducible jobs. It is still in development.
 
 ## Research
 
